@@ -10,14 +10,14 @@
 * 2020-10-14: Android 10 & Firefox (Focus) 81.0 (Mozilla/5.0 (Android 10; Mobile; rv:81.0) Gecko/81.0 Firefox/81.0)
 
 ## Problems (resolved):
-N/A
-
-## Problems (outstanding):
 * 2020-10-14: Android 10 & Huawei Browser 10.0.2.303 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.64 HuaweiBrowser/10.0.2.303 Mobile Safari/537.36) - see issue #14
 * 2020-10-14: Android 10 & DuckDuckGo 5 (Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/86.0.4240.75 Mobile DuckDuckGo/5 Safari/537.36) - see issue #15
 * 2020-10-14: Android 10 & Phoenix 5.7 (Mozilla/5.0 (Linux; U; Android 10; en-gb; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.75 Mobile Safari/537.36 PHX/5.7) - see issue #16
 * 2020-10-14: Android 10 & Mint Browser 3.6.0 (Mozilla/5.0 (Linux; U; Android 10; en-gb; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/61.0.3163.128 Mobile Safari/537.36 XiaoMi/Mint Browser/3.6.0) - see issue #17
 * 2020-10-14: Android 10 & Ecosia 78.0.3904.86 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.96 Mobile Safari/537.36 (Ecosia android@78.0.3904.96)) - see issue #18
+
+## Problems (outstanding):
+
 
 ## Non-Identifiable
 * 2020-10-14: Android 10 & Brave Browser 1.15.73 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.75 Mobile Safari/537.36)
