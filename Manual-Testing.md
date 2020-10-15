@@ -19,6 +19,7 @@
 
 ## Problems (outstanding):
 * 2020-10-15: Android 10 & Smooz 1.52.1/318 (Mozilla/5.0 (Linux; Android 10; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.99 Mobile Safari/537.36 Smooz/1.52.1/318) - see issue #20
+* 2020-10-15: Android 10 & Cake Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09 Build/HUAWEIBLA-L09S; Cake) AppleWebKit/537.36 (KHTML, like Gecko) Version/6.0.24 Chrome/86.0.4240.99 Mobile Safari/537.36) - see issue #21
 
 ## Non-Identifiable
 * 2020-10-14: Android 10 & Brave Browser 1.15.73 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.75 Mobile Safari/537.36)
