@@ -30,6 +30,9 @@
 * 2020-10-15: Android 10 & AVG Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09; U; en) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.137 Mobile Tenta/4.0.33 Build/2642 Safari/537.36)
 * 2020-10-15: Android 10 & Avast Secure Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09; U; en) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/64.0.3282.137 Mobile Tenta/4.0.33 Build/2642 Safari/537.36)
 * 2020-10-15: Android 10 & Majar Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.116 Mobile Safari/537.36)
+* 2020-10-15: Android 10 & Vivaldi (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.77 Mobile Safari/537.36)
+* 2020-10-15: Android 10 & Berry Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09 Build/HUAWEIBLA-L09S; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/86.0.4240.99 Mobile Safari/537.36)
+* 2020-10-15: Android 10 & Via Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09 Build/HUAWEIBLA-L09S; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/86.0.4240.99 Mobile Safari/537.36)
 
 ## Not Tested
 * 2020-10-14: Android 10 & Tor Browser 9.5.4 - need remote server to test
