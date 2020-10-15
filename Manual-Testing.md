@@ -9,6 +9,7 @@
 * 2020-10-14: Android 10 & Samsung Browser 12.1 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/12.1 Chrome/79.0.3945.136 Mobile Safari/537.36)
 * 2020-10-14: Android 10 & Firefox (Focus) 81.0 (Mozilla/5.0 (Android 10; Mobile; rv:81.0) Gecko/81.0 Firefox/81.0)
 * 2020-10-15: Android 10 & Aloha 2.23.0 (Mozilla/5.0 (Linux; Android 10; HUAWEI BLA-L09 Build/NMF26F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.96 Mobile Safari/537.36 AlohaBrowser/2.23.0)
+* 2020-10-15: Android 10 & Yandex Browser 20.8.5.97.00 (Mozilla/5.0 (Linux; arm_64; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.135 YaBrowser/20.8.5.97.00 Mobile Safari/537.36)
 
 ## Problems (resolved):
 * 2020-10-14: Android 10 & Huawei Browser 10.0.2.303 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.64 HuaweiBrowser/10.0.2.303 Mobile Safari/537.36) - see issue #14
