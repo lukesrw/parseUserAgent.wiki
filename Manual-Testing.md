@@ -8,6 +8,7 @@
 * 2020-10-14: Android 10 & UC Browser (Mozilla/5.0 (Linux; U; Android 10; en-US; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/78.0.3904.108 UCBrowser/13.3.0.1302 Mobile Safari/537.36)
 * 2020-10-14: Android 10 & Samsung Browser 12.1 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/12.1 Chrome/79.0.3945.136 Mobile Safari/537.36)
 * 2020-10-14: Android 10 & Firefox (Focus) 81.0 (Mozilla/5.0 (Android 10; Mobile; rv:81.0) Gecko/81.0 Firefox/81.0)
+* 2020-10-15: Android 10 & Aloha 2.23.0 (Mozilla/5.0 (Linux; Android 10; HUAWEI BLA-L09 Build/NMF26F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.96 Mobile Safari/537.36 AlohaBrowser/2.23.0)
 
 ## Problems (resolved):
 * 2020-10-14: Android 10 & Huawei Browser 10.0.2.303 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.64 HuaweiBrowser/10.0.2.303 Mobile Safari/537.36) - see issue #14
@@ -28,4 +29,3 @@
 ## Not Tested
 * 2020-10-14: Android 10 & Tor Browser 9.5.4 - need remote server to test
 * 2020-10-14: Android 10 & Puffin Browser - need remote server to test
-* 2020-10-14: Android 10 & Aloha - need remote server to test
