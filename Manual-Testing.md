@@ -17,10 +17,10 @@
 * 2020-10-14: Android 10 & Phoenix 5.7 (Mozilla/5.0 (Linux; U; Android 10; en-gb; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.75 Mobile Safari/537.36 PHX/5.7) - see issue #16
 * 2020-10-14: Android 10 & Mint Browser 3.6.0 (Mozilla/5.0 (Linux; U; Android 10; en-gb; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/61.0.3163.128 Mobile Safari/537.36 XiaoMi/Mint Browser/3.6.0) - see issue #17
 * 2020-10-14: Android 10 & Ecosia 78.0.3904.86 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.96 Mobile Safari/537.36 (Ecosia android@78.0.3904.96)) - see issue #18
-
-## Problems (outstanding):
 * 2020-10-15: Android 10 & Smooz 1.52.1/318 (Mozilla/5.0 (Linux; Android 10; BLA-L09 Build/HUAWEIBLA-L09S) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.99 Mobile Safari/537.36 Smooz/1.52.1/318) - see issue #20
 * 2020-10-15: Android 10 & Cake Browser (Mozilla/5.0 (Linux; Android 10; BLA-L09 Build/HUAWEIBLA-L09S; Cake) AppleWebKit/537.36 (KHTML, like Gecko) Version/6.0.24 Chrome/86.0.4240.99 Mobile Safari/537.36) - see issue #21
+
+## Problems (outstanding):
 
 ## Non-Identifiable
 * 2020-10-14: Android 10 & Brave Browser 1.15.73 (Mozilla/5.0 (Linux; Android 10; BLA-L09) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.75 Mobile Safari/537.36)
