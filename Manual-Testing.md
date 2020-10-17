@@ -1,4 +1,10 @@
 # Working
+## Windows
+* Chrome
+* Firefox
+* Edge
+* Internet Explorer
+
 ## Android
 * Chrome
 * Firefox
@@ -19,6 +25,7 @@
 
 # Problems
 ## Outstanding
+
 ## Not Tested
 * Tor Browser - need remote server to test
 * Puffin Browser - need remote server to test
